@@ -1,0 +1,20 @@
+《讓愛貼近生活》完整網站｜使用說明
+
+這是殿殿 Aljalju 的 AI LINE 貼圖作品暨心得網站。
+
+【直接在電腦上開啟】
+解壓縮後，雙擊 index.html，使用 Chrome 或 Edge 開啟。
+
+【手機觀看】
+可使用支援本機 HTML 的瀏覽器或將網站發布到 GitHub Pages 後用網址瀏覽。
+
+【發布成公開網址（GitHub Pages）】
+1. 登入 GitHub，建立一個公開 Repository，例如 love-stickers。
+2. 把 index.html 上傳到儲存庫根目錄（不要再包一層資料夾）。
+3. 在 Settings → Pages → Build and deployment 中選 Deploy from a branch，選 main / (root)，儲存。
+4. 等 GitHub 顯示網站 URL 後，用該網址於電腦或手機瀏覽。
+
+圖片與影片已嵌入 index.html，無須額外 assets 資料夾；保留使用者既有版型與內容。
+LINE 商店連結須連網才能開啟，Google Fonts 也在連網時載入，離線會使用系統字型。
+
+提醒：公開前，請檢查朋友回饋截圖中的頭像與其他可辨識資料，並確認取得適當分享同意。
